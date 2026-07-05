@@ -1,0 +1,63 @@
+/**
+ * app/globals.css
+ * ─────────────────────────────────────────────────────────────────────────────
+ * Tailwind CSS v4 — single import, zero config file needed.
+ * Theme tokens (màu neon Web3) định nghĩa trực tiếp tại đây bằng @theme,
+ * tự động sinh ra các utility class tương ứng (vd: bg-neon-cyan, text-neon-violet).
+ * ─────────────────────────────────────────────────────────────────────────────
+ */
+@import "tailwindcss";
+
+@theme {
+  /* ── Nền tối Web3 ── */
+  --color-base-950: #06070a;
+  --color-base-900: #08090d;
+  --color-base-800: #0d0f15;
+
+  /* ── Bảng neon chủ đạo ── */
+  --color-neon-cyan: #22d3ee;
+  --color-neon-cyan-dim: #0e7490;
+  --color-neon-violet: #a78bfa;
+  --color-neon-violet-dim: #6d28d9;
+  --color-neon-magenta: #e879f9;
+  --color-neon-emerald: #34d399;
+  --color-neon-amber: #fbbf24;
+  --color-neon-rose: #fb7185;
+
+  --font-display: "Geist", "Inter", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, monospace;
+}
+
+html,
+body {
+  background-color: var(--color-base-950);
+  color: #f4f4f5;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thanh cuộn mảnh, tối, hợp tông Web3 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
